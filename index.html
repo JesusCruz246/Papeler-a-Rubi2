@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Papelería RUBI - Menú de Productos</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One:wght@400&family=Comic+Neue:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Elementos animados esquina superior izquierda -->
+    <div class="animated-corner">
+        <div class="diamond-icon">💎</div>
+        <div class="bow-icon">🎀</div>
+        <div class="rubi-text">RUBI</div>
+    </div>
+
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo-container">
+                <div class="logo-image-container">
+                    <img src="Logo.jpg" alt="RUBI PAPELERÍA KAWAII" class="logo-image">
+                </div>
+                <p class="subtitle">¡Donde la creatividad cobra vida!</p>
+            </div>
+            <div class="magic-wand">🪄</div>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="nav">
+            <button class="nav-btn active" data-category="all">🌟 Todo</button>
+            <button class="nav-btn" data-category="escolar">📚 Escolar</button>
+            <button class="nav-btn" data-category="arte">🎨 Material</button>
+            <button class="nav-btn" data-category="oficina">💼 Oficina</button>
+            <button class="nav-btn" data-category="decoracion">🎀 Decoración</button>
+        </nav>
+
+        <!-- Menu Sections -->
+        <main class="menu-container">
+            <!-- Escolar Section -->
+            <section class="menu-section" data-category="escolar">
+                <h2 class="section-title">📚 Material Escolar</h2>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="item-image">✏️</div>
+                        <div class="item-content">
+                            <h3>Lápices de Colores</h3>
+                            <p>Set de 24 colores vibrantes</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-image">📝</div>
+                        <div class="item-content">
+                            <h3>Cuadernos Mágicos</h3>
+                            <p>Con portadas brillantes y hojas suaves</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-image">🧪</div>
+                        <div class="item-content">
+                            <h3>Slime</h3>
+                            <p>Para crear obras de arte increíbles</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-image">📏</div>
+                        <div class="item-content">
+                            <h3>Reglas Brillantes</h3>
+                            <p>Con diseños de unicornios y estrellas</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-image">🧽</div>
+                        <div class="item-content">
+                            <h3>Borradores</h3>
+                            <p>Para pintar tus sueños</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Arte Section -->
+            <section class="menu-section" data-category="arte">
+                <h2 class="section-title">🎨 Material</h2>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="item-image">🎀</div>
+                        <div class="item-content">
+                            <h3>Ligas y Moños</h3>
+                            <p>Colores brillantes y duraderos</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-image">🖌️</div>
+                        <div class="item-content">
+                            <h3>Pinceles Mágicos</h3>
+                            <p>Set completo de diferentes tamaños</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Oficina Section -->
+            <section class="menu-section" data-category="oficina">
+                <h2 class="section-title">💼 Material de Oficina</h2>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="item-image">📋</div>
+                        <div class="item-content">
+                            <h3>Organizadores Coloridos</h3>
+                            <p>Para mantener todo en orden</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-image">📌</div>
+                        <div class="item-content">
+                            <h3>Clips Brillantes</h3>
+                            <p>Con formas de corazones y estrellas</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-image">📎</div>
+                        <div class="item-content">
+                            <h3>Grapas Decorativas</h3>
+                            <p>Para unir tus documentos con estilo</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-image">🗂️</div>
+                        <div class="item-content">
+                            <h3>Carpetas Mágicas</h3>
+                            <p>Con diseños únicos y especiales</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Decoración Section -->
+            <section class="menu-section" data-category="decoracion">
+                <h2 class="section-title">🎀 Decoración y Manualidades <span class="animated-diamond">💎</span></h2>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="item-image">🎈</div>
+                        <div class="item-content">
+                            <h3>Stickers Brillantes</h3>
+                            <p>Para decorar todo lo que quieras</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-image">🎁</div>
+                        <div class="item-content">
+                            <h3>Papel de Regalo</h3>
+                            <p>Con diseños de unicornios y arcoíris</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-image">🎁</div>
+                        <div class="item-content">
+                            <h3>Bolsas de Regalo</h3>
+                            <p>Que saltan de la página</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-image">🎨</div>
+                        <div class="item-content">
+                            <h3>Marcadores Mágicos</h3>
+                            <p>Que cambian de color</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="thank-you-message">
+                    <h3>🎉 ¡Gracias por tu compra! 🎉</h3>
+                    <p>Tu apoyo nos ayuda a seguir creando productos mágicos para ti</p>
+                </div>
+                <div class="social-links">
+                    <a href="https://facebook.com/RubiL" target="_blank" class="social-link facebook-link">📘 Síguenos en Facebook: Rubi L</a>
+                    <a href="https://instagram.com/RUBI.L26" target="_blank" class="social-link instagram-link">📷 Síguenos en Instagram: RUBI.L26</a>
+                </div>
+                <div class="share-section">
+                    <button class="share-btn" onclick="sharePage()">📤 Compartir Link</button>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
